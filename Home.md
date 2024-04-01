@@ -11,7 +11,7 @@ The Caesar Cipher GUI is a simple graphical user interface (GUI) application bui
 - Option to choose between encryption and decryption modes.
 - Display of the encrypted or decrypted result in real-time.
 
-                   ![image](https://github.com/ZeshanAsad/PRODIGY_CS_01/assets/93868293/a762fb14-54b9-4fd2-95ae-79bd9780026a)
+![image](https://github.com/ZeshanAsad/PRODIGY_CS_01/assets/93868293/a762fb14-54b9-4fd2-95ae-79bd9780026a)
 
 ### How to Use
 1. **Enter Message:** Input the message you want to encrypt or decrypt in the "Message" field.
