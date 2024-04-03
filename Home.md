@@ -27,5 +27,5 @@ This Caesar Cipher GUI application was created by [Muhammad Zeeshan Asad](https:
 
 ### License
 
-This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_05/blob/main/LICENSE), allowing for free use, modification, and distribution.
+This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_01/blob/main/LICENSE), allowing for free use, modification, and distribution.
 However, users of this code are required to give credit to its original creator when using or modifying the code.
